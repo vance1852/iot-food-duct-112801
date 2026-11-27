@@ -21,3 +21,12 @@
 {"cursor":21,"device":"sampler","event":"tracer","payload":{"test":"L2","at":"east","value":0.15,"quality":"ok","interval":[150,185]}}
 {"cursor":22,"device":"meter","event":"flow","payload":{"test":"L2","branch":"B1","lps":21,"pressure":-7,"interval":[146,192],"rev":2}}
 {"cursor":23,"device":"sampler","event":"tracer","payload":{"test":"L2","at":"north","value":0.13,"quality":"ok","interval":[151,184]}}
+{"cursor":24,"device":"dampers","event":"actual","payload":{"test":"E-high","states":{"east":"high","north":"low","west":"low"},"interval":[82,94],"rev":2}}
+{"cursor":25,"device":"meter","event":"flow","payload":{"test":"E-high","branch":"B1","lps":35,"pressure":-7,"interval":[83,92],"rev":2}}
+{"cursor":26,"device":"sampler","event":"tracer","payload":{"test":"E-high","at":"north","value":0.1,"quality":"ok","interval":[85,91]}}
+{"cursor":27,"device":"dampers","event":"actual","payload":{"test":"N-high","states":{"east":"low","north":"high","west":"low"},"interval":[95,111],"rev":2}}
+{"cursor":28,"device":"meter","event":"flow","payload":{"test":"N-high","branch":"B2","lps":37,"pressure":-6,"interval":[97,109],"rev":2}}
+{"cursor":29,"device":"sampler","event":"tracer","payload":{"test":"N-high","at":"east","value":0.1,"quality":"ok","interval":[98,108]}}
+{"cursor":30,"device":"desk","event":"issued","payload":{"store":"east","id":"P-east","test":"E-high","mode":"high","term":[180,225]}}
+{"cursor":31,"device":"desk","event":"term_request","payload":{"store":"north","mode":"high","term":[180,225]}}
+{"cursor":32,"device":"desk","event":"declined_change","payload":{"store":"east","permit":"P-east","proposed":[210,250]}}

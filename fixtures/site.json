@@ -51,6 +51,35 @@
       "high"
     ]
   },
+  "season_demands": [
+    {
+      "store": "east",
+      "requested": [
+        180,
+        225
+      ],
+      "mode": "high",
+      "may_shift": false
+    },
+    {
+      "store": "north",
+      "requested": [
+        180,
+        225
+      ],
+      "mode": "high",
+      "may_shift": true
+    },
+    {
+      "store": "west",
+      "requested": [
+        160,
+        218
+      ],
+      "mode": "high",
+      "may_shift": true
+    }
+  ],
   "device_channels": [
     "crew",
     "dampers",

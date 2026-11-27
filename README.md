@@ -14,3 +14,7 @@ combination 表明登记的一组实际运行档，许可可分别约定单店�
 设备信封每行包含 cursor、device、event 和 payload。cursor 从 1 开始，表示消息到达顺序；设备自身的时刻、序列和身份保留在 payload。可能晚到的现场消息按样本中的到达顺序回放。
 
 GET /events 的 after 参数是最后读到的 cursor，缺省为 0，limit 在 1 到 250 之间。返回 events 以及可供下次读取的 after。POST /outbox 接收包含 device 和 payload 的 JSON 对象，返回 HTTP 202 表示发件已记入本地文件。实际设备的接收、读回和动作由各设备输入提供。
+
+## 补充现场字段
+
+试验区间和营业 term 都按站时钟计。season_demands 给出各店拟营业时间、档位和能否移时。declined_change 表示原经营方拒绝改变已经许可的时段。
