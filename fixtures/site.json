@@ -1,0 +1,62 @@
+{
+  "stores": {
+    "east": {
+      "hood": "H1",
+      "branch": "B1",
+      "open": true
+    },
+    "north": {
+      "hood": "H2",
+      "branch": "B2",
+      "open": true
+    },
+    "west": {
+      "hood": "H3",
+      "branch": "B3",
+      "open": false
+    }
+  },
+  "ducts": {
+    "shaft": "S0",
+    "fan": "F1",
+    "pressure_pa": [
+      -12,
+      -3
+    ],
+    "air_min_lps": {
+      "low": 15,
+      "high": 30
+    },
+    "tracer_max": 0.3
+  },
+  "branches": {
+    "B3": [
+      "tap3"
+    ],
+    "B4": [
+      "tap4"
+    ]
+  },
+  "shifts": {
+    "east": [
+      "low",
+      "high"
+    ],
+    "north": [
+      "low",
+      "high"
+    ],
+    "west": [
+      "low",
+      "high"
+    ]
+  },
+  "device_channels": [
+    "crew",
+    "dampers",
+    "desk",
+    "fan",
+    "meter",
+    "sampler"
+  ]
+}
